@@ -1,0 +1,6 @@
+% File     : AI054+1
+% Domain   : Hand-crafted
+% Status   : Theorem
+
+fof(ai054_1, conjecture,
+    ( ( ( p1 | p2 | p3 | p4 | p5 | p6 ) & ( p1 => q ) & ( p2 => q ) & ( p3 => q ) & ( p4 => q ) & ( p5 => q ) & ( p6 => q ) & ( q => r1 ) & ( r1 => r2 ) & ( r2 => r3 ) & ( r3 => r4 ) & ( r4 => r5 ) & ( r5 => r6 ) & ( r6 => r7 ) ) => r7 ) ).

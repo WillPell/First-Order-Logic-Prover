@@ -1,0 +1,36 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# pytest cache
+.pytest_cache/
+
+# Tests — not submitted
+tests/
+conftest.py
+
+# Holding back for separate commit
+legacy_datasets/
+report/
+requirements.txt
+examples.txt
+main.py
+
+# Generated benchmark output
+results.csv
+*_results.csv
+scout.csv
+*.log
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Datasets — only commit the primary subset
+datasets/*
+!datasets/primary/
+!datasets/primary/**
